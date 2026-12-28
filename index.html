@@ -376,6 +376,204 @@ footer{background:var(--ink);color:var(--mut-light);padding:54px 0 118px;border-
   .wa-icon-btn{width:44px;height:44px}
   .board-cols{grid-template-columns:1fr 1fr;gap:10px}
 }
+
+/* ===== Phone layout (<=640px). Desktop and tablet rules above are untouched. ===== */
+@media(max-width:640px){
+  html,body{overflow-x:clip}
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  section{padding:56px 0}
+  section[id],.book-card{scroll-margin-top:86px}
+  h2{font-size:33px;margin:14px 0 16px}
+  .lede{font-size:16px;line-height:1.6}
+  .eyebrow{font-size:12px;letter-spacing:.17em;line-height:1.55}
+  .sample-tag{font-size:11px;padding:5px 12px}
+  .btn{min-height:52px;font-size:15.5px;padding:14px 22px;text-align:center}
+
+  /* Nav: logo + name, WhatsApp, audit button, no crowding at 360px */
+  .nav{gap:8px;padding:8px 0}
+  .brand{gap:7px;min-height:48px;flex:none}
+  .brand svg{width:36px;height:36px}
+  .brand-name{font-size:15.5px}
+  .wa-icon-btn{width:48px;height:48px;margin-left:auto}
+  .wa-icon-btn svg{width:24px;height:24px}
+  .nav .btn{min-height:48px;padding:10px 15px;font-size:13px;white-space:nowrap;flex:none}
+
+  /* Hero + pipe */
+  .hero{padding:40px 0 54px}
+  .hero-top{gap:24px;margin-bottom:32px}
+  .hero h1{font-size:43px;margin-top:14px}
+  .hero-side p{font-size:16px;line-height:1.62;margin-bottom:20px}
+  .hero-side .btn{width:100%}
+  .pipe-card{padding:18px 14px 8px;border-radius:22px}
+  .pipe-head{gap:10px 16px;margin-bottom:2px}
+  .pipe-count{font-size:13.5px}
+  .pipe-count b{font-size:23px}
+  .pipe-mode{font-size:11.5px}
+  .pipe-head .btn{flex:1 1 100%;margin-left:0;min-height:52px;font-size:15px}
+  #pipeCanvas{height:322px}
+  .pipe-note{font-size:13.5px;line-height:1.55;padding:2px 2px 14px}
+
+  /* Clock */
+  .clock-grid{gap:34px}
+  .leak-bullets{gap:15px;margin-top:24px}
+  .leak-bullets li{font-size:16px;line-height:1.55}
+  .clock-card{padding:20px 14px 22px;border-radius:22px}
+  .clock-head{display:grid;grid-template-columns:1fr auto;gap:12px;font-size:13px}
+  .clock-head .legend{gap:6px}
+  .clock-head .legend span{align-items:flex-start;line-height:1.4}
+  .lg-bar{margin-top:7px;flex:none}
+  .lg-dot{margin-top:3px;flex:none}
+  .waiting-box{min-width:74px}
+  .waiting-box small{font-size:12px}
+  .waiting-box b{font-size:34px}
+  #clockCanvas{height:332px}
+  .clock-foot{gap:14px}
+  .clock-status{font-size:15px;line-height:1.55;min-width:0;flex:1 1 100%}
+  .clock-foot .btn{width:100%;min-height:52px;font-size:15px}
+
+  /* Two endings: captions in a clean row, never overlapping */
+  .timeline-card{padding:26px 16px 24px;border-radius:22px;margin-top:34px}
+  .tl-block + .tl-block{margin-top:40px}
+  .tl-label{font-size:14.5px;margin-bottom:22px}
+  .tl-block.bad .tl-label{margin-bottom:40px}
+  .tl-track{margin:0 12px}
+  .tl-gone{right:0;top:-34px;font-size:13.5px;white-space:nowrap}
+  .tl-captions{display:flex;height:auto;margin-top:12px;gap:6px}
+  .tl-cap{position:static;transform:none;flex:1;text-align:center;font-size:12.5px;line-height:1.4;white-space:normal}
+  .tl-cap small{font-size:11.5px;margin-top:2px}
+  .tl-cap.first{transform:none;text-align:left}
+  .tl-cap.last{transform:none;text-align:right}
+  .tl-block.bad .tl-captions{justify-content:flex-start;gap:22px}
+  .tl-block.bad .tl-cap{flex:none;text-align:left;font-size:13px}
+
+  /* Phone demo: language controls above the phone, one row of four */
+  .demo-grid{gap:34px}
+  .biz-tabs{gap:8px;margin-top:24px}
+  .biz-tab{flex:1;padding:12px 6px;font-size:14px;min-height:52px;white-space:nowrap}
+  .service-list{gap:17px;margin-top:24px}
+  .service-list b{font-size:16px}
+  .service-list span{font-size:15px;line-height:1.55}
+  .demo-cta{margin-top:26px}
+  .demo-cta .btn{width:100%}
+  .phone-zone{flex-direction:column;gap:20px}
+  .lang-col{order:-1;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%;max-width:344px}
+  .lang-col .sample-tag{grid-column:1/-1;justify-self:center;width:auto}
+  .lang-btn{text-align:center;padding:12px 4px;font-size:14px;min-height:52px}
+  .phone{width:min(322px,calc(100vw - 44px))}
+  .phone-screen{height:502px}
+  .bubble{font-size:14px;line-height:1.52}
+  .bubble small{font-size:11px}
+
+  /* Owner board + weekly report */
+  .board{padding:16px 12px;border-radius:22px;margin-top:34px}
+  .board-head{flex-wrap:wrap;gap:8px 12px}
+  .board-head h3{font-size:16.5px}
+  .board-cols{grid-template-columns:1fr 1fr;gap:10px}
+  .bcol{padding:11px;border-radius:15px}
+  .bcol:last-child{grid-column:1/-1}
+  .bcol h4{font-size:11.5px;margin-bottom:10px}
+  .lead-chip{padding:10px 11px;font-size:13px;line-height:1.45}
+  .lead-chip b{font-size:14px}
+  .lead-chip span{font-size:12.5px}
+  .report-strip{grid-template-columns:1fr 1fr;gap:20px 16px;padding:22px 18px;border-radius:20px}
+  .report-strip>div:first-child{grid-column:1/-1}
+  .report-strip .next-fix{font-size:18px}
+  .report-stat small{font-size:13px;line-height:1.45}
+  .report-stat b{font-size:30px}
+
+  /* Architecture: layers contained, list cards clear of the visual */
+  .arch-grid{gap:26px}
+  .layers-visual{height:318px}
+  .iso-layer{width:206px;height:206px;margin-left:-103px}
+  .layer-list{position:relative;z-index:2}
+  .layer-item{padding:16px 18px;min-height:52px}
+  .layer-item.active{transform:none}
+  .layer-item h4{font-size:16.5px;gap:8px}
+  .layer-item p{font-size:15px;line-height:1.55}
+  .own-tag{font-size:10.5px;padding:4px 10px}
+  .arch-note{font-size:14px;line-height:1.6}
+
+  /* Calculator: 48px slider touch area */
+  .calc-card{padding:26px 20px;border-radius:22px;margin-top:34px;gap:30px}
+  .calc-row{margin-bottom:20px}
+  .calc-row label{font-size:15.5px;margin-bottom:2px;align-items:baseline}
+  .calc-row output{font-size:17px;flex:none}
+  input[type=range]{height:48px}
+  .bucket-svg{width:132px}
+  .calc-amount{font-size:42px}
+  .bucket-zone small{font-size:13.5px;line-height:1.5}
+  .bucket-zone .btn{width:100%}
+
+  /* Delivery + pricing */
+  .deliver-line{margin:40px 0 4px}
+  .deliver-steps{grid-template-columns:1fr 1fr;gap:24px 16px}
+  .dstep{padding-right:0}
+  .dstep .dot{width:20px;height:20px;margin-bottom:10px}
+  .dstep b{font-size:14.5px;line-height:1.45}
+  .pilot-card{padding:28px 22px;border-radius:22px;margin-top:42px;gap:26px}
+  .pilot-card h3{font-size:29px}
+  .pilot-card p{font-size:15.5px;line-height:1.6}
+  .pilot-services{font-size:14.5px;line-height:1.7;padding:16px 17px}
+  .pilot-price{font-size:46px}
+  .pilot-right .btn{width:100%;margin-top:16px}
+  .price-grid{gap:14px}
+  .plan{padding:24px 20px;border-radius:20px}
+  .plan h3{font-size:19px}
+  .plan .best{font-size:14px;line-height:1.55;min-height:0;margin-bottom:16px}
+  .plan small.lab{font-size:11.5px}
+  .plan .setup{font-size:30px}
+  .plan .monthly{font-size:23px;margin-bottom:12px}
+  .plan summary{font-size:15px;min-height:52px;display:flex;align-items:center;gap:6px;padding:8px 0}
+  .plan .services{font-size:14.5px;line-height:1.7}
+  .monthly-line{font-size:16px;line-height:1.65}
+  .reason{padding:18px 19px}
+  .reason b{font-size:16px}
+  .reason span{font-size:14.5px;line-height:1.6}
+  .not-card{padding:20px}
+  .not-card h3{font-size:17px}
+  .not-card p{font-size:14.5px;line-height:1.6}
+
+  /* Final CTA + booking form */
+  .final{padding-bottom:104px}
+  .final-grid{gap:34px}
+  .final-bullets{font-size:16px;gap:13px;margin:24px 0 28px}
+  .final-grid .btn{width:100%;margin-left:0!important}
+  .final-grid .btn + .btn{margin-top:12px}
+  .envelope-card{padding:22px 18px 24px;border-radius:22px}
+  .envelope{width:min(282px,88%);margin:26px auto 22px}
+  .envelope-card .env-status{font-size:14.5px;line-height:1.6}
+  .book-card{padding:28px 20px;border-radius:22px;margin-top:42px}
+  .book-card h3{font-size:25px;line-height:1.2}
+  .book-card .fsub{font-size:15.5px;line-height:1.65;margin-bottom:24px}
+  .fgrid{gap:15px}
+  .field label{font-size:15px}
+  .field input,.field select,.field textarea{font-size:16px;padding:14px 16px;min-height:56px;border-radius:13px}
+  .field textarea{min-height:98px}
+  .book-card .btn{min-height:58px;font-size:17px;margin-top:22px}
+  .form-note{font-size:13.5px;line-height:1.55}
+  .success h3{font-size:26px}
+  .success .btn{width:100%}
+
+  /* Footer + floating WhatsApp clear of content */
+  footer{padding:48px 0 132px}
+  .foot-grid{gap:30px}
+  footer .brand svg{width:38px;height:38px}
+  .foot-grid h4{font-size:16px;margin-bottom:8px}
+  .foot-grid a{min-height:48px;font-size:15.5px;padding:6px 0}
+  .foot-grid>div:last-child{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+  .foot-grid>div:last-child h4{grid-column:1/-1}
+  .foot-note{font-size:13.5px;line-height:1.6;gap:8px}
+  .float-wa{width:54px;height:54px;right:14px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .float-wa svg{width:28px;height:28px}
+}
+@media(max-width:380px){
+  .hero-side .btn{font-size:14.5px;padding:14px 14px;white-space:nowrap}
+  .hero h1{font-size:40px}
+  h2{font-size:31px}
+  .brand-name{font-size:15px}
+  .nav .btn{padding:10px 12px;font-size:12.5px}
+}
 </style>
 </head>
 <body>
@@ -916,14 +1114,16 @@ var pipe = {cv:$("pipeCanvas"), sealed:false, parts:[], leaked:661, booked:311, 
 var SOURCES = ["WhatsApp","Instagram","Google","Website","Ads","Missed calls"];
 var CRACKS = [{at:.34,label:"Late reply"},{at:.58,label:"After hours"},{at:.82,label:"No follow-up"}];
 function pipeGeom(w,h){
-  var labelW = w < 560 ? 74 : 104;
-  return {x0:labelW+34, x1:w-(w<560?52:76), y:h*0.44, labelW:labelW};
+  var small = w < 560;
+  var labelW = small ? 66 : 104;
+  return {x0:labelW+(small?26:34), x1:w-(small?58:76), y:h*(small?0.40:0.44),
+    labelW:labelW, small:small, sealOff:small?29:30, sealR:small?18:21, sealRing:small?23.5:27};
 }
 function drawPipe(now){
   var s = setupCanvasCache(pipe), ctx=s.ctx, w=s.w, h=s.h, g=pipeGeom(w,h);
   ctx.clearRect(0,0,w,h);
   /* source labels + converging lines */
-  ctx.font = "600 12px Manrope, sans-serif"; ctx.textBaseline="middle";
+  ctx.font = "600 "+(g.small?11.5:12)+"px Manrope, sans-serif"; ctx.textBaseline="middle";
   SOURCES.forEach(function(name,i){
     var sy = 34 + i*((h-110)/5);
     ctx.fillStyle = "#b7aacd"; ctx.textAlign="left";
@@ -939,7 +1139,7 @@ function drawPipe(now){
   roundRect(ctx, g.x0-8, g.y-17, (g.x1-g.x0)+16, 34, 17); ctx.fill();
   ctx.strokeStyle="rgba(216,204,244,.35)"; ctx.lineWidth=1.2; ctx.stroke();
   /* cracks + labels, or seal bands when sealed */
-  CRACKS.forEach(function(c){
+  CRACKS.forEach(function(c, ci){
     var cx = g.x0 + (g.x1-g.x0)*c.at;
     if(pipe.sealed){
       ctx.fillStyle="#7130bd"; roundRect(ctx,cx-9,g.y-21,18,42,7); ctx.fill();
@@ -955,7 +1155,10 @@ function drawPipe(now){
     }
     ctx.fillStyle = pipe.sealed ? "#d8ccf4" : "#9d8fc0";
     ctx.font="600 11.5px Manrope, sans-serif"; ctx.textAlign="center";
-    ctx.fillText(pipe.sealed ? c.label+" sealed" : c.label, cx, g.y+66);
+    /* Phone: stagger the three labels on two rows so they never overlap */
+    var labelY = g.small ? g.y + (ci===1 ? 88 : 60) : g.y+66;
+    var labelText = pipe.sealed && !g.small ? c.label+" sealed" : c.label;
+    ctx.fillText(labelText, cx, labelY);
   });
   ctx.fillStyle="rgba(183,170,205,.75)"; ctx.font="600 11.5px Manrope, sans-serif"; ctx.textAlign="center";
   ctx.fillText(pipe.sealed ? "Nothing lost silently" : "Lost silently", (g.x0+g.x1)/2, h-14);
@@ -967,10 +1170,10 @@ function drawPipe(now){
     ctx.fill();
   });
   /* seal at the end */
-  var sx=g.x1+30, pulse = 1 + pipe.sealPulse*0.16;
-  ctx.beginPath(); ctx.arc(sx,g.y,27*pulse,0,Math.PI*2);
+  var sx=g.x1+g.sealOff, pulse = 1 + pipe.sealPulse*0.16;
+  ctx.beginPath(); ctx.arc(sx,g.y,g.sealRing*pulse,0,Math.PI*2);
   ctx.strokeStyle="rgba(198,179,236,.55)"; ctx.lineWidth=1.6; ctx.stroke();
-  ctx.beginPath(); ctx.arc(sx,g.y,21*pulse,0,Math.PI*2);
+  ctx.beginPath(); ctx.arc(sx,g.y,g.sealR*pulse,0,Math.PI*2);
   ctx.fillStyle="#5e259e"; ctx.fill();
   ctx.strokeStyle="#f6f1e6"; ctx.lineWidth=3.4; ctx.lineCap="round"; ctx.lineJoin="round";
   ctx.beginPath(); ctx.moveTo(sx-8,g.y+0.5); ctx.lineTo(sx-2.5,g.y+6.5); ctx.lineTo(sx+9,g.y-6.5); ctx.stroke();
@@ -1081,7 +1284,8 @@ function fmtHour(h){
 function drawClock(){
   var s = setupCanvasCache(clock), ctx=s.ctx, w=s.w, h=s.h;
   ctx.clearRect(0,0,w,h);
-  var cx=w/2, cy=h/2+6, R=Math.min(w,h)/2-58;
+  var small = w < 560;
+  var cx=w/2, cy=h/2+6, R=Math.min(w,h)/2-(small?66:58);
   /* ring, cracking outward as waiting piles up */
   var waiting = clock.dots.filter(function(d){return d.state==="wait";}).length;
   var crack = clock.on ? 0 : Math.min(1, waiting/26);
@@ -1100,7 +1304,8 @@ function drawClock(){
   ctx.fillStyle="#6a5c8c"; ctx.font="600 11px Manrope, sans-serif"; ctx.textAlign="center"; ctx.textBaseline="middle";
   [[0,"12 am"],[6,"6 am"],[12,"12 pm"],[18,"6 pm"]].forEach(function(pair){
     var a=hourAngle(pair[0]);
-    ctx.fillText(pair[1], cx+Math.cos(a)*(R-30), cy+Math.sin(a)*(R-30));
+    var lr = small ? R-24 : R-30;
+    ctx.fillText(pair[1], cx+Math.cos(a)*lr, cy+Math.sin(a)*lr);
   });
   /* enquiry dots around the ring */
   clock.dots.forEach(function(d){
@@ -1118,9 +1323,9 @@ function drawClock(){
   ctx.fillStyle="#24202f"; ctx.fill();
   /* centre time */
   var f=fmtHour(clock.hour);
-  ctx.fillStyle="#24202f"; ctx.font="800 30px Archivo, sans-serif";
+  ctx.fillStyle="#24202f"; ctx.font="800 "+(small?25:30)+"px Archivo, sans-serif";
   ctx.fillText(f.t, cx, cy-10);
-  ctx.font="700 12.5px Manrope, sans-serif"; ctx.fillStyle="#5e259e";
+  ctx.font="700 "+(small?12:12.5)+"px Manrope, sans-serif"; ctx.fillStyle="#5e259e";
   ctx.fillText(clock.on ? "LeadSealed on · answering" : (f.staff ? "Staff on duty" : "Staff offline"), cx, cy+18);
   $("waitingCount").textContent = waiting;
   $("clockStatus").textContent = clock.on
@@ -1251,6 +1456,11 @@ function renderChat(){
   $("demoBizName").textContent = data.name;
   var box = $("demoChat"); box.innerHTML="";
   var msgs = data.langs[demo.lang];
+  function chatScroll(){
+    /* Phone: follow the newest message like a real chat, so the booked
+       confirmation is never clipped inside the phone frame. */
+    if(window.innerWidth < 640) box.scrollTo({top:box.scrollHeight, behavior:"smooth"});
+  }
   msgs.forEach(function(m, idx){
     var el=document.createElement("div");
     if(m[0]==="sys"){ el.className="bubble b-sys"; el.textContent=m[1]; }
@@ -1263,16 +1473,17 @@ function renderChat(){
     }
     box.appendChild(el);
     if(reduced){ el.classList.add("show"); return; }
-    var delay = 350 + idx*780;
+    var phone = window.innerWidth < 640;
+    var delay = phone ? 260 + idx*540 : 350 + idx*780;
     if(m[0]==="out"){
       demo.timers.push(setTimeout(function(){
         var tp=document.createElement("div");
         tp.className="typing show"; tp.innerHTML="<i></i><i></i><i></i>";
-        box.insertBefore(tp, el);
-        demo.timers.push(setTimeout(function(){ tp.remove(); el.classList.add("show"); }, 620));
+        box.insertBefore(tp, el); chatScroll();
+        demo.timers.push(setTimeout(function(){ tp.remove(); el.classList.add("show"); chatScroll(); }, phone?430:620));
       }, delay));
     } else {
-      demo.timers.push(setTimeout(function(){ el.classList.add("show"); }, delay));
+      demo.timers.push(setTimeout(function(){ el.classList.add("show"); chatScroll(); }, delay));
     }
   });
 }
@@ -1386,9 +1597,10 @@ watch($("reportStrip"), function(v){
 
 /* ============ 6. ARCHITECTURE layers ============ */
 var layersVisual=$("layersVisual"), isoLayers=[];
+function layerTop(li){ return (li*(window.innerWidth<640?32:46))+"px"; }
 for(var li=0; li<5; li++){
   var d=document.createElement("div"); d.className="iso-layer";
-  d.style.top=(li*46)+"px";
+  d.style.top=layerTop(li);
   d.style.background=["#d8ccf4","#e9e1f9","#efe8ff","#f6f1e6","#ffffff"][li];
   d.style.zIndex=String(5-li);
   layersVisual.appendChild(d); isoLayers.push(d);
@@ -1408,6 +1620,9 @@ layerItems.forEach(function(item, i){
   item.addEventListener("mouseenter", function(){ layerManual=true; setLayer(i); });
 });
 setLayer(2);
+window.addEventListener("resize", function(){
+  isoLayers.forEach(function(layer, j){ layer.style.top=layerTop(j); });
+});
 watch($("system"), function(v){
   if(v && !reduced && !layerTimer){
     layerTimer=setInterval(function(){
