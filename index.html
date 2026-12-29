@@ -130,6 +130,48 @@ html.cv-off main section,html.cv-off footer{content-visibility:visible}
 .cov-summary b{font-size:17px}
 }
 @media (max-width:640px){.inq{flex-wrap:wrap}.inq-main{flex:1 1 calc(100% - 60px)}.inq-main b{flex-wrap:nowrap;white-space:nowrap}.inq-main time{white-space:nowrap}.inq-main span{white-space:normal;overflow:visible}.inq .pill{margin-left:49px}}
+/* Facebook icon + sensible mobile scale (preview) */
+.fb-icon-btn{background:var(--purple);color:var(--cream);display:inline-flex;border-radius:50%;flex:none;justify-content:center;align-items:center;width:42px;height:42px}
+.fb-icon-btn svg{width:21px;height:21px}
+.fb-cta{margin-top:2px}
+@media (max-width:640px){
+body{font-size:15px;line-height:1.58;padding-bottom:calc(64px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+section{padding:48px 0}
+h2{font-size:24px;line-height:1.22}
+.lede{font-size:14.5px;line-height:1.6}
+.eyebrow{font-size:10px}
+.btn{min-height:46px;padding:10px 18px;font-size:14.5px}
+.nav{gap:7px;padding:6px 0}
+.brand-name{font-size:14.5px}
+.ig-icon-btn{display:inline-flex!important;width:38px;height:38px;margin-left:auto}
+.fb-icon-btn{width:38px;height:38px}
+.ig-icon-btn svg,.fb-icon-btn svg{width:19px;height:19px}
+.wa-icon-btn{width:38px;height:38px;margin-left:0}
+.wa-icon-btn svg{width:20px;height:20px}
+.nav .btn{display:none}
+.hero{padding:22px 0 34px}
+.hero-top{gap:12px;margin-bottom:18px}
+.hero h1{margin-top:10px;font-size:31px;line-height:1.15}
+.hero-short{font-size:14.5px;line-height:1.58;margin-bottom:14px}
+.m-actions{gap:8px}
+.m-actions .btn{min-height:46px;padding:10px 8px;font-size:14px}
+.m-btn-wa svg{width:18px;height:18px}
+.m-proof{margin-top:12px}
+.m-proof li{padding:6px 4px;font-size:11px}
+.m-sticky-bar{padding:8px 12px calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));gap:8px}
+.m-sticky-bar a{min-height:46px;font-size:14px;gap:7px}
+.m-sticky-wa svg{width:19px;height:19px}
+.book-card .btn{min-height:50px;font-size:15px}
+.calc-amount{font-size:30px}
+.plan .setup,.plan .monthly{font-size:23px}
+.foot-grid a{font-size:14px}
+}
+@media (max-width:380px){
+.hero h1{font-size:29px}
+.m-actions .btn{font-size:13.5px}
+.brand-name{font-size:14px}
+.ig-icon-btn,.fb-icon-btn,.wa-icon-btn{width:36px;height:36px}
+}
 </style>
 </head>
 <body>
@@ -153,6 +195,9 @@ html.cv-off main section,html.cv-off footer{content-visibility:visible}
 <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
 <circle cx="17.3" cy="6.7" r="1.35" fill="currentColor"/>
 </symbol>
+<symbol id="fb-icon" viewBox="0 0 24 24">
+<path d="M13.6 21v-7.2h2.4l.4-2.9h-2.8V9c0-.8.3-1.4 1.5-1.4h1.4V5c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7v2.3H8.4v2.9h2.4V21h2.8z" fill="currentColor"/>
+</symbol>
 <symbol id="wa-icon" viewBox="0 0 32 32">
 <path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.6 1.8 6.6L3 29l6.6-1.7c1.9 1.1 4.1 1.7 6.4 1.7 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.6l-.4-.2-4.2 1.1 1.1-4.1-.3-.4C5.5 19.8 4.9 18 4.9 16 4.9 9.9 9.9 4.9 16 4.9S27.1 9.9 27.1 16 22.1 26.7 16 26.7zm6.1-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-1 .5-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/>
 </symbol>
@@ -174,6 +219,7 @@ html.cv-off main section,html.cv-off footer{content-visibility:visible}
 <a href="#pricing">Pricing</a>
 </nav>
 <a class="ig-icon-btn" href="https://www.instagram.com/leadsealed/" target="_blank" rel="noopener" aria-label="LeadSealed on Instagram"><svg aria-hidden="true"><use href="#ig-icon"/></svg></a>
+<a class="fb-icon-btn" href="https://www.facebook.com/people/LeadSealed/61598253717156/" target="_blank" rel="noopener" aria-label="LeadSealed on Facebook"><svg aria-hidden="true"><use href="#fb-icon"/></svg></a>
 <a class="wa-icon-btn" href="https://wa.me/917795333510?text=Hello%20LeadSealed%2C%20I%20want%20a%20free%2020%20minute%20Lead%20Leak%20Audit.%20My%20business%20type%20is%20" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg aria-hidden="true"><use href="#wa-icon"/></svg></a>
 <a class="btn btn-lav" href="#book">Free Leak Audit</a>
 </div>
@@ -587,6 +633,7 @@ html.cv-off main section,html.cv-off footer{content-visibility:visible}
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
 <a class="btn btn-purple" style="margin-left:10px;border-color:rgba(246,241,230,.4)" href="https://wa.me/917795333510?text=Hello%20LeadSealed%2C%20I%20want%20a%20free%2020%20minute%20Lead%20Leak%20Audit.%20My%20business%20type%20is%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon" fill="#f6f1e6"/></svg>WhatsApp 77953 33510</a>
 <a class="ig-cta" href="https://www.instagram.com/leadsealed/" target="_blank" rel="noopener" aria-label="LeadSealed on Instagram"><svg aria-hidden="true"><use href="#ig-icon"/></svg>Follow @leadsealed on Instagram</a>
+<a class="ig-cta fb-cta" href="https://www.facebook.com/people/LeadSealed/61598253717156/" target="_blank" rel="noopener" aria-label="LeadSealed on Facebook"><svg aria-hidden="true"><use href="#fb-icon"/></svg>Follow LeadSealed on Facebook</a>
 </div>
 <div class="envelope-card">
 <p class="sealed-so-far">Sealed so far<b id="sealedCounter">120</b></p>
@@ -665,6 +712,7 @@ html.cv-off main section,html.cv-off footer{content-visibility:visible}
 <a href="https://wa.me/917795333510?text=Hello%20LeadSealed%2C%20I%20want%20a%20free%2020%20minute%20Lead%20Leak%20Audit.%20My%20business%20type%20is%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa-icon"/></svg>WhatsApp 77953 33510</a>
 <a href="mailto:leadsealed@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5zm2.3.3L12 11l7.7-5.7H4.3z"/></svg>leadsealed@gmail.com</a>
 <a href="https://www.instagram.com/leadsealed/" target="_blank" rel="noopener" aria-label="LeadSealed on Instagram"><svg class="ig-svg" aria-hidden="true"><use href="#ig-icon"/></svg>@leadsealed on Instagram</a>
+<a href="https://www.facebook.com/people/LeadSealed/61598253717156/" target="_blank" rel="noopener" aria-label="LeadSealed on Facebook"><svg aria-hidden="true"><use href="#fb-icon"/></svg>LeadSealed on Facebook</a>
 <p style="font-weight:600;font-size:14.5px;padding:8px 0">Hours: Mon to Sat, 11 AM to 7 PM IST</p>
 </div>
 <div>
